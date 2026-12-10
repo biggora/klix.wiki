@@ -2,6 +2,8 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
+> Reviewed 2026-12-10 against @biggora/klix 1.0.7, published 2026-12-10.
+
 ## Start Here
 
 - [README](https://github.com/biggora/klix#readme) - install instructions, plain Node.js usage, API surface, callback/webhook verification, and NestJS adapter setup.
@@ -19,5 +21,7 @@ This wiki is intentionally minimal. The maintained documentation lives in the re
 - NestJS adapter: see the README `NestJS` section.
 - Webhook and callback verification: see the README `Callback and Webhook Verification` section.
 - Notes: see the README `Notes` section.
+
+See the focused wiki pages for [installation](Installation), the [API reference](API-Reference), [FAQ](FAQ), and the [changelog summary](Changelog).
 
 Please update the README first when behavior, options, or examples change.

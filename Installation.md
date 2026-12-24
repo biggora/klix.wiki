@@ -1,5 +1,7 @@
 # Installation
 
+> Reviewed 2026-12-24 against @biggora/klix 1.0.8.
+
 Install the published package:
 
 ```bash

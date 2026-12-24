@@ -1,5 +1,7 @@
 # API Reference
 
+> Reviewed 2026-12-24 against @biggora/klix 1.0.8.
+
 `createKlixClient(options)` returns a client with `balance`, `billing`, `billingTemplates`, `clients`, `companyStatements`, `paymentMethods`, `payoutMethods`, `publicKey`, `purchases`, and `webhooks` resources.
 
 Required options are `apiKey` and `brandId`. Optional options include `baseUrl`, `timeoutMs` (default `30000`), `fetch` (defaults to `globalThis.fetch`), `enablePaymentMethodsCache` (default `true`), and `paymentMethodsCacheTtlMs` (default `60000`).
